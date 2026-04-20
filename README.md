@@ -46,4 +46,4 @@ Figurer sparas i `figures/`.
 
 ## Rapport
 
-[Öppna rapporten](report.html)
+[Öppna rapporten](https://henrikanderss0n.github.io/R-programmering-forsakringsanalys/report.html)
